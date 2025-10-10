@@ -28,50 +28,72 @@ const projects = [
   {
     id: 1,
     title: "Cultiva Fácil",
-    description: "Plataforma completa de e-commerce com React, Node.js e PostgreSQL",
+    description: "Aplicação web para auxiliar pequenos agricultores no gerenciamento e monitoramento eficiente de suas culturas",
     image: "/modern-ecommerce-website.png",
-    tags: ["React", "Node.js", "PostgreSQL", "Stripe"],
+    tags: ["React", "Node.js", "PostgreSQL", "APIs Meteorológicas", "Chatbot AI"],
     category: "Web Development",
     details:
-      "Sistema completo de e-commerce com carrinho de compras, pagamentos integrados, painel administrativo e dashboard de vendas. Implementado com arquitetura escalável e design responsivo.",
-    liveUrl: "https://seu-projeto-1.com", 
-    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-1", 
+      "Plataforma completa para gestão agrícola, permitindo monitoramento do ciclo de plantio, controle de recursos, geração de relatórios detalhados e alertas inteligentes. Inclui integração com previsão do tempo, fases da lua e chatbot assistente 'Bento' para suporte ao agricultor.",
+    githubUrl: "https://github.com/MatheusMV05/Projetos-2---G1", 
   },
   {
     id: 2,
     title: "CUIDA",
-    description: "Aplicativo de treinos personalizados com React Native",
+    description: "Software desenvolvido em Django para otimizar a gestão hospitalar em hospitais públicos, facilitando a administração de pacientes e organização de dados.",
     image: "/fitness-app-interface.png",
-    tags: ["React Native", "Firebase", "Redux"],
-    category: "Mobile",
+    tags: ["Django", "Python", "HTML", "CSS", "JavaScript", "PostgreSQL", "Azure", "Cypress"],
+    category: "Web Development",
     details:
-      "Aplicativo mobile para acompanhamento de treinos, com planos personalizados, tracking de progresso e integração com wearables. Interface intuitiva e gamificação.",
-    liveUrl: "https://seu-projeto-2.com", 
-    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-2", 
+      "Sistema completo para gestão hospitalar, com interface intuitiva para diferentes profissionais de saúde. Permite cadastro de pacientes, médicos e atendentes, agendamento de consultas, geração de relatórios e backup automático de dados. Desenvolvido como projeto acadêmico na disciplina de Fundamentos de Desenvolvimento de Software - CESAR School 2024.2.",
+    
+    githubUrl: "https://github.com/Jeraross/CUIDA", 
   },
   {
     id: 3,
     title: "Brasfi",
-    description: "Painel de controle com visualizações de dados em tempo real",
+    description: "Site institucional da Brasfi, com frontend em React + TypeScript e backend em Spring Boot, com banco PostgreSQL.",
     image: "/analytics-dashboard-charts.png",
-    tags: ["Vue.js", "D3.js", "Python", "FastAPI"],
-    category: "Data Visualization",
+    tags: ["React", "TypeScript", "Spring Boot", "Java", "PostgreSQL", "Vite", "Maven"],
+    category: "Web Development",
     details:
-      "Dashboard interativo para análise de dados empresariais com gráficos dinâmicos, relatórios automatizados e alertas em tempo real. Integração com múltiplas fontes de dados.",
-    liveUrl: "https://seu-projeto-3.com", 
-    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-3", 
+      "Plataforma institucional completa, com frontend moderno em React + TypeScript e backend robusto em Spring Boot. Permite a gestão de páginas, conteúdos e serviços, mantendo persistência em banco de dados PostgreSQL. Projeto estruturado para desenvolvimento escalável, com build tools Vite e Maven e organização clara entre frontend e backend.",
+    githubUrl: "https://github.com/MatheusMV05/projetos3g2", 
   },
   {
     id: 4,
     title: "Jogo da Barbie",
+    description: "Jogo investigativo feito em C com Raylib, onde o jogador assume o papel de detetive para descobrir o admirador secreto da Barbie com pistas geradas por IA.",
+    image: "/business-management-system.png",
+    tags: ["C", "Raylib", "IA", "Gemini API", "Game Development"],
+    category: "Game Development",
+    details:
+      "Sistema completo de gestão empresarial com módulos de vendas, estoque, financeiro e RH. Arquitetura microserviços e interface moderna.",
+     
+    githubUrl: "https://github.com/maludantass/barbie", 
+  },
+  {
+    id: 5,
+    title: "Gerenciador de Banco",
     description: "ERP completo para pequenas e médias empresas",
     image: "/business-management-system.png",
     tags: ["Angular", "Spring Boot", "MySQL"],
     category: "Enterprise",
     details:
-      "Sistema completo de gestão empresarial com módulos de vendas, estoque, financeiro e RH. Arquitetura microserviços e interface moderna.",
-    liveUrl: "https://seu-projeto-4.com", 
-    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-4", 
+      "Um jogo encantador que combina narrativa interativa, gráficos e áudio, permitindo ao jogador investigar pistas únicas geradas dinamicamente por uma IA. Desenvolvido em C utilizando Raylib, com lista encadeada para armazenamento de pistas e estrutura modular do código para cenas, interface e lógica do jogo.",
+   
+    githubUrl: "https://github.com/maludantass/Sistema-de-Gerenciamento-de-Bancos", 
+  },
+  {
+    id: 6,
+    title: "Site para EJ",
+    description: "Site institucional da empresa júnior desenvolvido com Next.js, apresentando serviços, projetos e informações institucionais.",
+    image: "/business-management-system.png",
+    tags: ["Next.js", "React", "Vercel", "Tailwind CSS", "TypeScript"],
+    category: "Enterprise",
+    details:
+      "Plataforma institucional moderna e responsiva, desenvolvida com Next.js e hospedada na Vercel. O site apresenta informações sobre a empresa júnior, seus serviços, projetos realizados e formas de contato, utilizando uma interface limpa e profissional.",
+    liveUrl: "https://ej-website-3kfgohcc1-mariajuliadantas08-5922s-projects.vercel.app", 
+    githubUrl: "https://github.com/mariajuliadantas/EjWebsite", 
   },
 ]
 
