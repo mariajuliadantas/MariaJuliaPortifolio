@@ -23,31 +23,31 @@ import {
   Moon,
 } from "lucide-react"
 
-// Mock data - substitua pelos seus dados reais
+
 const projects = [
   {
     id: 1,
-    title: "CUIDA",
+    title: "Cultiva Fácil",
     description: "Plataforma completa de e-commerce com React, Node.js e PostgreSQL",
     image: "/modern-ecommerce-website.png",
     tags: ["React", "Node.js", "PostgreSQL", "Stripe"],
     category: "Web Development",
     details:
       "Sistema completo de e-commerce com carrinho de compras, pagamentos integrados, painel administrativo e dashboard de vendas. Implementado com arquitetura escalável e design responsivo.",
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://seu-projeto-1.com", 
+    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-1", 
   },
   {
     id: 2,
-    title: "Cultiva Fácil",
+    title: "CUIDA",
     description: "Aplicativo de treinos personalizados com React Native",
     image: "/fitness-app-interface.png",
     tags: ["React Native", "Firebase", "Redux"],
     category: "Mobile",
     details:
       "Aplicativo mobile para acompanhamento de treinos, com planos personalizados, tracking de progresso e integração com wearables. Interface intuitiva e gamificação.",
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://seu-projeto-2.com", 
+    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-2", 
   },
   {
     id: 3,
@@ -58,20 +58,20 @@ const projects = [
     category: "Data Visualization",
     details:
       "Dashboard interativo para análise de dados empresariais com gráficos dinâmicos, relatórios automatizados e alertas em tempo real. Integração com múltiplas fontes de dados.",
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://seu-projeto-3.com", 
+    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-3", 
   },
   {
     id: 4,
-    title: "Jogo Barbie",
+    title: "Jogo da Barbie",
     description: "ERP completo para pequenas e médias empresas",
     image: "/business-management-system.png",
     tags: ["Angular", "Spring Boot", "MySQL"],
     category: "Enterprise",
     details:
       "Sistema completo de gestão empresarial com módulos de vendas, estoque, financeiro e RH. Arquitetura microserviços e interface moderna.",
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://seu-projeto-4.com", 
+    githubUrl: "https://github.com/mariajuliadantas/seu-projeto-4", 
   },
 ]
 
@@ -115,12 +115,12 @@ const certifications = [
 ]
 
 const skills = [
-  { name: "Liderança", icon: Brain, level: 90 },
-  { name: "Comunicação", icon: Globe, level: 95 },
-  { name: "Trabalho em Equipe", icon: Code, level: 88 },
-  { name: "Resolução de Problemas", icon: Database, level: 92 },
-  { name: "Criatividade", icon: Palette, level: 85 },
-  { name: "Adaptabilidade", icon: Smartphone, level: 90 },
+  { name: "Liderança", icon: Brain },
+  { name: "Comunicação", icon: Globe },
+  { name: "Trabalho em Equipe", icon: Code },
+  { name: "Resolução de Problemas", icon: Database },
+  { name: "Criatividade", icon: Palette },
+  { name: "Adaptabilidade", icon: Smartphone },
 ]
 
 export default function Portfolio() {
@@ -266,11 +266,25 @@ export default function Portfolio() {
           </div>
 
           <div className="flex justify-center gap-6">
-            <Button variant="ghost" size="icon" className="w-12 h-12 hover-glow glass-effect hover:bg-amber-500/10">
-              <Github className="w-6 h-6" />
+            <Button
+              variant="ghost"
+              size="icon"
+              className="w-12 h-12 hover-glow glass-effect hover:bg-amber-500/10"
+              asChild
+            >
+              <a href="https://github.com/mariajuliadantas" target="_blank" rel="noopener noreferrer">
+                <Github className="w-6 h-6" />
+              </a>
             </Button>
-            <Button variant="ghost" size="icon" className="w-12 h-12 hover-glow glass-effect hover:bg-amber-500/10">
-              <Linkedin className="w-6 h-6" />
+            <Button
+              variant="ghost"
+              size="icon"
+              className="w-12 h-12 hover-glow glass-effect hover:bg-amber-500/10"
+              asChild
+            >
+              <a href="https://linkedin.com/in/mariajuliadma" target="_blank" rel="noopener noreferrer">
+                <Linkedin className="w-6 h-6" />
+              </a>
             </Button>
             <Button variant="ghost" size="icon" className="w-12 h-12 hover-glow glass-effect hover:bg-amber-500/10">
               <Download className="w-6 h-6" />
@@ -307,50 +321,9 @@ export default function Portfolio() {
             {skills.map((skill, index) => (
               <div key={skill.name} className="group relative" style={{ animationDelay: `${index * 0.1}s` }}>
                 {/* Skill bubble */}
-                <div className="relative w-32 h-32 rounded-full glass-effect hover-glow transition-all duration-500 flex flex-col items-center justify-center cursor-pointer group-hover:scale-110">
+                <div className="relative w-32 h-32 rounded-full glass-effect hover-glow transition-all duration-500 flex flex-col items-center justify-center cursor-pointer group-hover:scale-110 border border-amber-500/20">
                   <skill.icon className="w-8 h-8 text-primary mb-2 group-hover:text-accent transition-colors" />
                   <span className="text-sm font-medium text-center px-2">{skill.name}</span>
-
-                  {/* Circular progress ring */}
-                  <svg className="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 100 100">
-                    <circle
-                      cx="50"
-                      cy="50"
-                      r="45"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      className="text-muted/20"
-                    />
-                    <circle
-                      cx="50"
-                      cy="50"
-                      r="45"
-                      fill="none"
-                      stroke="url(#gradient)"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeDasharray={`${2 * Math.PI * 45}`}
-                      strokeDashoffset={
-                        skillsInView ? `${2 * Math.PI * 45 * (1 - skill.level / 100)}` : `${2 * Math.PI * 45}`
-                      }
-                      className="transition-all duration-2000 ease-out"
-                      style={{ transitionDelay: `${index * 0.2}s` }}
-                    />
-                    <defs>
-                      <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stopColor="hsl(var(--primary))" />
-                        <stop offset="100%" stopColor="hsl(var(--accent))" />
-                      </linearGradient>
-                    </defs>
-                  </svg>
-
-                  {/* Percentage display */}
-                  <div className="absolute -bottom-8 left-1/2 transform -translate-x-1/2">
-                    <span className="text-xs font-bold text-primary bg-background/80 px-2 py-1 rounded-full border border-primary/20">
-                      {skill.level}%
-                    </span>
-                  </div>
                 </div>
               </div>
             ))}
@@ -493,17 +466,23 @@ export default function Portfolio() {
             <Button
               size="lg"
               className="text-lg px-8 py-6 bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 border-0 shadow-lg hover:shadow-amber-500/25"
+              asChild
             >
-              <Mail className="w-5 h-5 mr-2" />
-              Enviar Email
+              <a href="mailto:seu-email@exemplo.com">
+                <Mail className="w-5 h-5 mr-2" />
+                Enviar Email
+              </a>
             </Button>
             <Button
               variant="outline"
               size="lg"
               className="text-lg px-8 py-6 glass-effect hover-glow border-amber-500/30 bg-transparent hover:bg-amber-500/10"
+              asChild
             >
-              <Linkedin className="w-5 h-5 mr-2" />
-              LinkedIn
+              <a href="https://linkedin.com/in/mariajuliadma" target="_blank" rel="noopener noreferrer">
+                <Linkedin className="w-5 h-5 mr-2" />
+                LinkedIn
+              </a>
             </Button>
             <Button
               variant="outline"
